@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Medical Data and Weights (Large files)
+clinical_carotid_dataset_v3/
+best_model.pth
+
+# Visualizations (Optional, but keeping on github is ok, or we can ignore them if they are generated)
+# We can include them if the user wants to show them. Let's not ignore PNGs for now.
